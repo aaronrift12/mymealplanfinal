@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "firebase": "^12.6.0",
+    "react-native-gesture-handler": "^2.29.1"
+  }
+}
